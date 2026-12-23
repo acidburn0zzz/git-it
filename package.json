@@ -27,12 +27,12 @@
   },
   "dependencies": {
     "concat-stream": "~1.2.1",
-    "ecstatic": "^0.5.4",
+    "ecstatic": "^4.1.4",
     "github-oauth": "0.0.4",
     "glob": "^3.2.11",
-    "handlebars": "^2.0.0-alpha.4",
-    "marked": "^0.3.2",
-    "request": "~2.74.0",
+    "handlebars": "^4.7.10",
+    "marked": "^18.4.4",
+    "request": "~2.88.2",
     "workshopper-jlord": "^0.0.6",
     "cheerio": "~0.17.0"
   }
